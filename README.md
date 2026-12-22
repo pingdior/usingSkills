@@ -3,10 +3,10 @@
 日常在用的 AI Agent **Skill**（可复用任务指令集）合集，遵循 Anthropic Agent Skills 文件规范，可直接放进 Claude Code、Cursor、DeepSeek Harness、WorkBuddy 等支持 Skill 的 agent。
 
 - **作者**：pingdior
-- **技能数量**：47 个，分 7 类
+- **技能数量**：48 个，分 7 类
 - **许可**：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（可自由使用和修改，需署名）
 
-> 🆕 **最近更新**：[`rapid-learn`](#七学习1-个) 升级到 v1.1，新增**高三理科复习分支**：一轮/二轮复习、错题和试卷复盘、跨对话累积的薄弱点总表，以及数学、物理、化学、生物各科的错因分类和验算规则。
+> 🆕 **最近更新**：新增 [`monthly-strategy-review`](#六工作与写作13-个) v1.0，支持每月定期（或单次建基线）做个人战略与破局诊断：30 天时间 ROI 审计、旧思维反证、结合最新 AI 能力的 3 个非显而易见机会、P0/P1/P2 破局路线图与跨月二元验收闭环（含可复制单条提示词）。
 
 ---
 
@@ -54,6 +54,7 @@ cp -R /tmp/usingSkills/rapid-learn ~/.workbuddy/skills/   # WorkBuddy
 | 一件复杂的事想不清楚 | `multi-angle-evidence-analysis` | — |
 | 出小红书或视频号内容 | `xiaohongshu-trending-content-script` | → `xiaohongshu-platform-card-output` |
 | 用 AI 编码 agent 开发产品 | `create-vibe-project` | → `cto-for-videcoding` |
+| 每月做个人战略复盘、查时间 ROI 与破局路线 | `monthly-strategy-review` | 配合定时任务每月 28 日自动验收上月 P0 微调 |
 
 ---
 
@@ -157,9 +158,9 @@ python3 -m unittest discover -s tests/agent_design -v
 | `game-design-prompt-rpg-framework` | RPG 游戏框架设计 |  |
 | `ming-dynasty-game-prompt` | 明朝历史模拟游戏 |  |
 
-### 六、工作与写作（12 个）
+### 六、工作与写作（13 个）
 
-日常交付物：文档、简历、周报、项目规则。
+日常交付物：文档、简历、周报、月度战略复盘、项目规则。
 
 | 技能 | 说明 | 附带资料 |
 |---|---|:---:|
@@ -167,6 +168,7 @@ python3 -m unittest discover -s tests/agent_design -v
 | `resume-expert` | 简历优化 |  |
 | `reading-summary` | 超可读写作标准：结论先行、倒金字塔 |  |
 | `summary-for-week` | 周报整理与复盘总结 |  |
+| `monthly-strategy-review` | 月度战略与破局诊断：30 天时间 ROI 审计、旧思维反证、AI 新机会与 P0/P1/P2 跨月验收闭环 | ✅ |
 | `software-app-development-core-prompt` | 软件项目开发的核心规则 |  |
 | `create-vibe-project` | Vibe Coding 的 8 条工程纪律，用于开新项目或给 AI 编码 agent 立规矩 |  |
 | `cto-for-videcoding` | 指导 AI 编码 agent 开发多端数字服务（多角色、合规、支付、AI 集成）。也可作为 `AGENTS.md` 或 `.cursor/rules/` 加载 |  |
